@@ -106,3 +106,4 @@ Skills auditadas e testadas pelo Klaus. Cada uma está na mesma estrutura das de
 | [`yt-package`](skills/yt-package/) | criacao | Revisar titulo e thumbnail do YouTube juntos | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | | | ✅ |
 | [`yt-retention`](skills/yt-retention/) | criacao | Achar onde o publico abandona o video pelo CSV do Studio | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | | | ✅ |
 | [`yt-viral`](skills/yt-viral/) | criacao | Ranquear videos do nicho pelo multiplo sobre a mediana do canal | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | | | ✅ |
+| [`yt-edit`](skills/yt-edit/) | criacao | Gerar lista de cortes de silencio e repeticao a partir da transcricao | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | | | ✅ |
