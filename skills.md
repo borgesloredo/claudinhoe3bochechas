@@ -104,3 +104,4 @@ Skills auditadas e testadas pelo Klaus. Cada uma está na mesma estrutura das de
 | [`style-sampling`](skills/style-sampling/) | vídeo e animação | Replica estilos visuais aprovados em novos vídeos | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | | | ✅ |
 | [`reanimate`](skills/reanimate/) | animacao | Recriar animacoes de video GIF ou site com comparacao quadro a quadro | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | MIT | | | ✅ |
 | [`yt-package`](skills/yt-package/) | criacao | Revisar titulo e thumbnail do YouTube juntos | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | | | ✅ |
+| [`yt-retention`](skills/yt-retention/) | criacao | Achar onde o publico abandona o video pelo CSV do Studio | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | MIT | | | ✅ |
