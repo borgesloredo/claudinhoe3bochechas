@@ -61,7 +61,7 @@ Para conversar em Libras, o ambiente precisa colaborar. Preste atenção a quatr
 
 > [ATENÇÃO] Não fale em português, com voz, enquanto sinaliza. Além de prejudicar a gramática da Libras, como vimos nas aulas anteriores, isso divide a sua atenção. E, na presença de pessoas surdas, evite conversar apenas oralmente com outro ouvinte: sinalize também, para que todos tenham acesso ao que está sendo dito. Excluir alguém da conversa que acontece à sua frente é uma das queixas mais frequentes das pessoas surdas.
 
-## Tomada de turno
+## Tomada de turno e feedback
 
 ### O que é turno
 
@@ -109,9 +109,7 @@ Para indicar que terminou e que o outro pode entrar, quem sinaliza:
 
 Se precisar interromper, por não ter entendido algo essencial, faça-o de forma clara e educada: erga a mão, obtenha o olhar e sinalize DESCULPA, EU NÃO-ENTENDER, ou DESCULPA, DE-NOVO POR-FAVOR. Interromper para pedir esclarecimento é bem recebido. Deixar o outro sinalizar por cinco minutos para só então revelar que não entendeu nada é que causa incômodo.
 
-## Feedback: mostrar que está acompanhando
-
-### O interlocutor ativo
+### Feedback: o interlocutor ativo
 
 Quem recebe uma mensagem em Libras não fica imóvel. Dá retorno o tempo todo, mostrando que está acompanhando, que entendeu, que se surpreendeu, que discorda, que precisa de mais explicação. Esse retorno é o **feedback**, e na conversa em língua de sinais ele é intenso e visível. Um interlocutor de rosto parado deixa o sinalizante inseguro: será que ele está entendendo?
 
@@ -165,6 +163,8 @@ O bloco a seguir revisa sinais centrais para a abertura de qualquer conversa. Vo
 {"sinal":"NOME","cm":"U","maos":1,"local":"peito","mov":"lado","orient":"palma para dentro","enm":"neutra","desc":"Mão com indicador e médio estendidos e unidos, na horizontal, à frente do peito; deslocar para o lado em movimento curto.","conf":"alta"}
 {"sinal":"CONVERSAR","cm":"5","maos":2,"local":"neutro","mov":"alternado","orient":"palmas para cima","enm":"neutra","desc":"Mãos abertas à frente do corpo, palmas para cima, movendo-se alternadamente para a frente e para trás. Há variação: confira em vídeo.","conf":"media"}
 {"sinal":"AMIGO","cm":"PLANA","maos":1,"local":"peito","mov":"toque-duplo","orient":"palma para cima","enm":"simpatia","desc":"Mão aberta, dedos unidos, palma para cima; a lateral da mão toca o peito duas vezes. Confira a forma em vídeo.","conf":"media"}
+
+> [SAIBA MAIS] O sinal pessoal, que identifica cada pessoa na comunidade surda, é atribuído por pessoas surdas, em geral a partir de uma característica física ou de um traço marcante de quem o recebe. Por isso, na apresentação, o aprendiz que ainda não tem sinal simplesmente informa isso; com a convivência, o sinal virá.
 
 ### Passar por uma conversa
 

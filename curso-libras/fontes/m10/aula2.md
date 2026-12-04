@@ -208,7 +208,7 @@ Não se trata de enfeite. São padrões que atravessam o vocabulário. Conhecê-
 
 ### A cabeça como lugar do pensamento
 
-Muitos sinais ligados à atividade mental são articulados na testa ou na têmpora: é o caso de sinais como PENSAR, SABER, ENTENDER, APRENDER, LEMBRAR e ESQUECER, na forma em que estão registrados nos dicionários (INES, 2011; Capovilla; Raphael, 2001). A cabeça funciona, metaforicamente, como recipiente das ideias: o conhecimento entra, fica guardado, some. Em APRENDER, a mão se fecha junto à testa, como quem pega algo e guarda.
+Muitos sinais ligados à atividade mental são articulados na testa ou na têmpora: é o caso de sinais como PENSAR, SABER, ENTENDER, APRENDER, LEMBRAR e ESQUECER, na forma em que estão registrados nos dicionários (INES, 2011) e na obra de Capovilla e Raphael (2001). A cabeça funciona, metaforicamente, como recipiente das ideias: o conhecimento entra, fica guardado, some. Em APRENDER, a mão se fecha junto à testa, como quem pega algo e guarda.
 
 ### O peito como lugar do sentimento
 
