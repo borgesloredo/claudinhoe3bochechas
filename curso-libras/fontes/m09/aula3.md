@@ -357,7 +357,7 @@ Muitas vezes, você entendeu uma parte. Em vez de pedir que o outro repita tudo,
 
 ### Recorrer a outros meios
 
-Quando o reparo em Libras não resolve, recorra sem constrangimento a outros meios visuais: escrita em papel ou no celular, desenho, calendário, objetos, imagens. A escrita deve ser simples e direta, com frases curtas, lembrando que o português é segunda língua para muitos surdos, como mostra Quadros (1997). E quando a situação envolver decisões importantes, em saúde, justiça, contratos, o correto é providenciar um intérprete profissional, direito que a legislação brasileira assegura no atendimento em serviços públicos e que este curso discutiu em módulos anteriores (Brasil, 2005; Brasil, 2015).
+Quando o reparo em Libras não resolve, recorra sem constrangimento a outros meios visuais: escrita em papel ou no celular, desenho, calendário, objetos, imagens. A escrita deve ser simples e direta, com frases curtas, lembrando que o português é segunda língua para muitos surdos, como mostra Quadros (1997). E quando a situação envolver decisões importantes, em saúde, justiça, contratos, o correto é providenciar um intérprete profissional, direito que a legislação brasileira assegura no atendimento em serviços públicos e que este curso discutiu em módulos anteriores (Brasil, 2005) e (Brasil, 2015).
 
 !fluxo O que fazer quando não entender | Avisar que não entendeu -> Pedir repetição devagar -> Pedir soletração ou explicação -> Confirmar repetindo -> Usar escrita, se preciso
 

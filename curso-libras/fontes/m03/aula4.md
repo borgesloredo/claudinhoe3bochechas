@@ -133,7 +133,7 @@ Compare:
 
 Assim como os pronomes pessoais, os possessivos não marcam gênero: MEU e MINHA têm o mesmo sinal, e o mesmo vale para SEU e SUA, DELE e DELA. Também não variam em número: "meu livro" e "meus livros" usam o mesmo possessivo.
 
-O possessivo pode vir antes ou depois do substantivo. As duas ordens ocorrem: MEU NOME e NOME MEU; SEU SINAL e SINAL SEU (Felipe, 2007). Para os possessivos de plural, como o correspondente a "nosso", confira o verbete em vídeo.
+O possessivo costuma vir antes do substantivo, como em MEU NOME e SEU SINAL, mas também pode aparecer depois dele. Para os possessivos de plural, como o correspondente a "nosso", confira o verbete em vídeo.
 
 ### ESTE, ESSE, AQUELE, AQUI e LÁ
 
@@ -186,7 +186,7 @@ Um modo de memorizar: nas perguntas de sim ou não, o rosto se abre, como quem o
 
 ### Os interrogativos básicos
 
-Os interrogativos são os sinais que correspondem a "o que", "quem", "onde", "como", "qual", "quando", "por que" e "quanto". Nas glosas, aparecem como O-QUE, QUEM, ONDE, COMO, QUAL, QUANDO, POR-QUE e QUANTO.
+Os interrogativos são os sinais que correspondem a "o que", "quem", "onde", "como", "qual", "quando", "por que" e "quanto". Nas glosas, seguindo a convenção de notação usada em materiais de ensino (Felipe, 2007), aparecem como O-QUE, QUEM, ONDE, COMO, QUAL, QUANDO, POR-QUE e QUANTO.
 
 Esses sinais estão entre os que mais variam na Libras, de região para região e até de geração para geração, e vários deles têm mais de uma forma em uso. A variação, como lembra a literatura da área, é própria de toda língua viva (Gesser, 2009). Por isso, esta aula adota um procedimento cuidadoso. Três deles são apresentados em ficha, em formas bastante difundidas, mas marcadas para verificação. Os demais são trabalhados em glosa, e você deverá aprender a forma em vídeo, no Dicionário do INES (INES, 2011), e com sinalizantes da sua região. O que não varia, e que você já pode dominar plenamente, é a expressão facial interrogativa e a estrutura das perguntas.
 

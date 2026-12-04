@@ -238,7 +238,7 @@ A gramática também é uma questão de respeito. Quando um ouvinte se dirige a 
 
 Há, ainda, uma razão profissional. Se o seu objetivo é atender melhor o público surdo no seu trabalho, a gramática lhe dará segurança para compreender, e não apenas para produzir. Surdos fluentes não sinalizam como os exemplos de livro: usam o espaço intensamente, encadeiam classificadores, marcam perguntas só com o rosto. Sem noções de gramática, você reconhecerá sinais isolados e perderá o sentido do conjunto. Quadros (2004), ao tratar da formação do tradutor e intérprete, insiste que o domínio das duas línguas em sua estrutura é condição do trabalho; guardadas as proporções, o mesmo vale para qualquer pessoa que queira conversar de verdade em Libras.
 
-> [ATENÇÃO] Este curso livre não forma intérpretes. A profissão de tradutor, intérprete e guia-intérprete de Libras é regulamentada pela Lei nº 12.319/2010, alterada pela Lei nº 14.704/2023, e exige formação específica (Brasil, 2010; Brasil, 2023). O conhecimento que você adquire aqui serve para a comunicação direta com pessoas surdas no seu cotidiano, e não para substituir o profissional em consultas, audiências ou aulas.
+> [ATENÇÃO] Este curso livre não forma intérpretes. A profissão de tradutor, intérprete e guia-intérprete de Libras é regulamentada pela Lei nº 12.319/2010, alterada pela Lei nº 14.704/2023, e exige formação específica (Brasil, 2010), com as alterações de 2023 (Brasil, 2023). O conhecimento que você adquire aqui serve para a comunicação direta com pessoas surdas no seu cotidiano, e não para substituir o profissional em consultas, audiências ou aulas.
 
 ## Diferenças entre a Libras e o português
 
