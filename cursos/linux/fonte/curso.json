@@ -1,0 +1,11 @@
+{"curso": "Linux: Fundamentos, Comandos e Administração Básica", "instituicao": "GRUPO BOLSA+ BRASIL", "horas_modulo": 25,
+ "modulos": [
+ {"n": 1, "nome": "Software Livre e o Universo Linux", "aulas": ["O que é software livre", "História: do Unix ao GNU e ao Linux", "Vantagens do software livre", "Licenças de software livre e a GPL", "Software livre no Brasil e no mercado de trabalho"]},
+ {"n": 2, "nome": "Distribuições Linux", "aulas": ["O que é uma distribuição Linux", "Debian e Ubuntu", "Fedora, CentOS e a família Red Hat", "Outras distribuições e usos específicos", "Como escolher a distribuição adequada"]},
+ {"n": 3, "nome": "Dispositivos, Instalação e Virtualização", "aulas": ["Dispositivos compatíveis com Linux", "Preparação: mídia de instalação e modo live", "Instalação passo a passo e particionamento", "Dual boot: Linux ao lado de outros sistemas", "Virtualização: Linux em máquinas virtuais"]},
+ {"n": 4, "nome": "Ambientes de Desktop e Uso Cotidiano", "aulas": ["Ambientes gráficos: conceitos e componentes", "O ambiente GNOME", "O ambiente KDE Plasma", "XFCE e outros ambientes leves", "Aplicativos do dia a dia e personalização"]},
+ {"n": 5, "nome": "Sistema de Arquivos e Terminal", "aulas": ["A estrutura de diretórios do Linux", "Primeiros passos no terminal e no shell", "Comandos de navegação", "Comandos de manipulação de arquivos e diretórios", "Ajuda, visualização e busca de conteúdo"]},
+ {"n": 6, "nome": "Gerenciamento de Arquivos, Usuários e Permissões", "aulas": ["Usuários e grupos", "Permissões e propriedade de arquivos", "Compactação, empacotamento e backup", "Editores de texto no terminal", "Redirecionamentos, pipes e filtros de texto"]},
+ {"n": 7, "nome": "Gerenciamento de Pacotes com o APT", "aulas": ["Pacotes, repositórios e o APT", "Instalando e removendo pacotes com o APT", "Atualizando o sistema com o APT", "Repositórios, dpkg e solução de problemas", "Outros formatos e gerenciadores de pacotes"]},
+ {"n": 8, "nome": "Configuração, Administração Básica e Próximos Passos", "aulas": ["Processos e serviços", "Configuração básica de rede", "Segurança básica e manutenção do sistema", "Introdução a scripts de shell", "Comunidades, certificações e próximos passos"]}
+ ]}

@@ -1,0 +1,41 @@
+CURSO LIVRE: LINUX - FUNDAMENTOS, COMANDOS E ADMINISTRAÇÃO BÁSICA
+Grupo Bolsa+ Brasil | EAD autoinstrucional | 200 horas | 8 módulos de 25 h | 40 aulas de 5 h
+
+ESTRUTURA DO PACOTE
+  Plano_Pedagogico/  Plano pedagógico do curso (DOCX e PDF)
+  Apostilas/         Uma apostila por módulo, com avaliação ao final (DOCX e PDF)
+  Gabaritos/         Gabarito comentado da avaliação e respostas dos exercícios de fixação, por módulo (DOCX e PDF)
+
+CARGA HORÁRIA
+  Módulo 1 - Software Livre e o Universo Linux ............................ 25 h
+  Módulo 2 - Distribuições Linux ........................................... 25 h
+  Módulo 3 - Dispositivos, Instalação e Virtualização ..................... 25 h
+  Módulo 4 - Ambientes de Desktop e Uso Cotidiano ......................... 25 h
+  Módulo 5 - Sistema de Arquivos e Terminal ............................... 25 h
+  Módulo 6 - Gerenciamento de Arquivos, Usuários e Permissões ............. 25 h
+  Módulo 7 - Gerenciamento de Pacotes com o APT ........................... 25 h
+  Módulo 8 - Configuração, Administração Básica e Próximos Passos ......... 25 h
+  TOTAL ................................................................... 200 h
+
+CHECKLIST APLICADO
+  [ok] 8 apostilas com capa padronizada (arte original + módulo, nome e carga horária na mesma posição)
+  [ok] Folha de rosto, sumário, apresentação, 5 aulas, avaliação, glossário e referências em todas
+  [ok] Cada aula com 27 a 37 páginas de conteúdo (mínimo exigido: 20 laudas)
+  [ok] Objetivos, introdução, seções numeradas, boxes Saiba mais/Atenção/Exemplo prático,
+       figuras, quadros e tabelas, atividades, resumo e estudo de caso em todas as aulas
+  [ok] 20 questões por avaliação (5 alternativas), gabaritos em arquivos separados
+  [ok] Toda citação tem referência na lista e toda referência da lista foi citada
+  [ok] Nenhuma marcação [VERIFICAR] restante
+  [ok] ABNT: A4, margens 3/2 cm, Arial 12, espaçamento 1,5, recuo 1,25 cm, citações autor-data,
+       numeração progressiva, paginação no canto superior direito, ilustrações com título e fonte
+
+PONTOS PARA CONFERÊNCIA HUMANA ANTES DA PUBLICAÇÃO
+  O acesso direto aos sites oficiais estava bloqueado no ambiente de produção; as fontes online
+  foram confirmadas por mecanismo de busca. Recomenda-se conferir no site oficial:
+  - Plano pedagógico, item Certificação: redação vigente dos arts. 39, § 2º, e 42 da Lei 9.394/1996
+    e dos arts. 1º e 3º do Decreto 5.154/2004 (planalto.gov.br), e se o Decreto 12.603/2025 alterou
+    algo nessa matéria.
+  - Módulo 1, Aula 5: caput do art. 16 da Lei 14.063/2020.
+  - Saídas de terminal, números de versão de pacotes e mensagens traduzidas são ilustrativos
+    (o texto avisa o aluno disso).
+  - Atalhos de teclado dos ambientes gráficos (Módulo 4) mudam entre versões.

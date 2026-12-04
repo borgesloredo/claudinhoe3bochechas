@@ -1,0 +1,10 @@
+{
+  "m8_debian_suporte": {"autor": "Debian", "ano": "2026f", "ref": "DEBIAN. **Suporte a usuários(as)**. [*S. l.*]: Software in the Public Interest, 2026f. Disponível em: https://www.debian.org/support.pt.html. Acesso em: 4 dez. 2026."},
+  "m8_ubuntu_suporte": {"autor": "Canonical", "ano": "2026d", "ref": "CANONICAL. **Community support**. London: Canonical, 2026d. Disponível em: https://ubuntu.com/support/community-support. Acesso em: 4 dez. 2026."},
+  "m8_fedora_ajuda": {"autor": "Fedora Project", "ano": "2026c", "ref": "FEDORA PROJECT. **Getting help**. [*S. l.*]: Fedora Project, 2026c. Disponível em: https://docs.fedoraproject.org/en-US/project/help/. Acesso em: 4 dez. 2026."},
+  "m8_lpi_010obj": {"autor": "Linux Professional Institute", "ano": "2026c", "ref": "LINUX PROFESSIONAL INSTITUTE. **Linux Essentials exam 010 objectives**. Toronto: LPI, 2026c. Disponível em: https://www.lpi.org/our-certifications/exam-010-objectives/. Acesso em: 4 dez. 2026."},
+  "m8_lpi_101obj": {"autor": "Linux Professional Institute", "ano": "2026d", "ref": "LINUX PROFESSIONAL INSTITUTE. **LPIC-1 exam 101 and 102 objectives**. Toronto: LPI, 2026d. Disponível em: https://www.lpi.org/our-certifications/exam-101-102-objectives/. Acesso em: 4 dez. 2026."},
+  "m8_redhat_rhcsa": {"autor": "Red Hat", "ano": "2026", "ref": "RED HAT. **Red Hat Certified System Administrator**. Raleigh: Red Hat, 2026. Disponível em: https://www.redhat.com/en/services/certification/rhcsa. Acesso em: 4 dez. 2026."},
+  "m8_lf_lfcs": {"autor": "Linux Foundation", "ano": "2026", "ref": "LINUX FOUNDATION. **Linux Foundation Certified System Administrator (LFCS)**. [*S. l.*]: Linux Foundation, 2026. Disponível em: https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/. Acesso em: 4 dez. 2026."},
+  "m8_progit": {"autor": "Chacon; Straub", "ano": "2014", "ref": "CHACON, Scott; STRAUB, Ben. **Pro Git**. 2. ed. New York: Apress, 2014. Disponível em: https://git-scm.com/book/pt-br/v2. Acesso em: 4 dez. 2026."}
+}

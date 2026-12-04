@@ -1,0 +1,6 @@
+{
+ "m3_ubuntu_notas": {"autor": "Canonical", "ano": "2026d", "ref": "CANONICAL. **Ubuntu 26.04 LTS release notes**. London: Canonical, 2026d. Disponível em: https://documentation.ubuntu.com/release-notes/26.04/. Acesso em: 4 dez. 2026."},
+ "m3_ubuntu_verificar": {"autor": "Canonical", "ano": "2026e", "ref": "CANONICAL. **How to verify your Ubuntu download**. London: Canonical, 2026e. Disponível em: https://ubuntu.com/tutorials/how-to-verify-ubuntu. Acesso em: 4 dez. 2026."},
+ "m3_microsoft_wsl": {"autor": "Microsoft", "ano": "2026a", "ref": "MICROSOFT. **What is the Windows Subsystem for Linux?**. Redmond: Microsoft, 2026a. Disponível em: https://learn.microsoft.com/en-us/windows/wsl/about. Acesso em: 4 dez. 2026."},
+ "m3_microsoft_criptografia": {"autor": "Microsoft", "ano": "2026b", "ref": "MICROSOFT. **Device encryption in Windows**. Redmond: Microsoft, 2026b. Disponível em: https://support.microsoft.com/en-us/windows/device-encryption-in-windows-cf7e2b6f-3e70-4882-9532-18633605b7df. Acesso em: 4 dez. 2026."}
+}

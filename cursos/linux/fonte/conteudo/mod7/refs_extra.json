@@ -1,0 +1,17 @@
+{
+  "m7_debian_sourceslist": {
+    "autor": "Debian",
+    "ano": "2026f",
+    "ref": "DEBIAN. **SourcesList**. [*S. l.*]: Debian Wiki, 2026f. Disponível em: https://wiki.debian.org/SourcesList. Acesso em: 4 dez. 2026."
+  },
+  "m7_debian_relnotes": {
+    "autor": "Debian",
+    "ano": "2025",
+    "ref": "DEBIAN. **Release notes for Debian 13 (trixie)**. [*S. l.*]: Software in the Public Interest, 2025. Disponível em: https://www.debian.org/releases/trixie/release-notes/index.html. Acesso em: 4 dez. 2026."
+  },
+  "m7_ubuntu_autoupd": {
+    "autor": "Canonical",
+    "ano": "2026d",
+    "ref": "CANONICAL. **Automatic updates**. London: Canonical, 2026d. (Ubuntu Server documentation). Disponível em: https://ubuntu.com/server/docs/how-to/software/automatic-updates/. Acesso em: 4 dez. 2026."
+  }
+}

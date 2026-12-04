@@ -1,0 +1,359 @@
+{
+ "tanenbaum2016": {
+  "autor": "Tanenbaum; Bos",
+  "ano": "2016",
+  "ref": "TANENBAUM, Andrew S.; BOS, Herbert. **Sistemas operacionais modernos**. 4. ed. São Paulo: Pearson Education do Brasil, 2016.",
+  "narr": "Tanenbaum e Bos"
+ },
+ "silberschatz2015": {
+  "autor": "Silberschatz; Galvin; Gagne",
+  "ano": "2015",
+  "ref": "SILBERSCHATZ, Abraham; GALVIN, Peter Baer; GAGNE, Greg. **Fundamentos de sistemas operacionais**. 9. ed. Rio de Janeiro: LTC, 2015.",
+  "narr": "Silberschatz, Galvin e Gagne"
+ },
+ "machado2013": {
+  "autor": "Machado; Maia",
+  "ano": "2013",
+  "ref": "MACHADO, Francis Berenger; MAIA, Luiz Paulo. **Arquitetura de sistemas operacionais**. 5. ed. Rio de Janeiro: LTC, 2013.",
+  "narr": "Machado e Maia"
+ },
+ "nemeth2007": {
+  "autor": "Nemeth; Snyder; Hein",
+  "ano": "2007",
+  "ref": "NEMETH, Evi; SNYDER, Garth; HEIN, Trent R. **Manual completo do Linux**: guia do administrador. 2. ed. São Paulo: Pearson Prentice Hall, 2007.",
+  "narr": "Nemeth, Snyder e Hein"
+ },
+ "nemeth2018": {
+  "autor": "Nemeth *et al.*",
+  "ano": "2018",
+  "ref": "NEMETH, Evi *et al.* **UNIX and Linux system administration handbook**. 5. ed. Boston: Addison-Wesley, 2018.",
+  "narr": "Nemeth *et al.*"
+ },
+ "shotts2019": {
+  "autor": "Shotts",
+  "ano": "2019",
+  "ref": "SHOTTS, William. **The Linux command line**: a complete introduction. 2. ed. San Francisco: No Starch Press, 2019."
+ },
+ "ward2021": {
+  "autor": "Ward",
+  "ano": "2021",
+  "ref": "WARD, Brian. **How Linux works**: what every superuser should know. 3. ed. San Francisco: No Starch Press, 2021."
+ },
+ "stallman2015": {
+  "autor": "Stallman",
+  "ano": "2015",
+  "ref": "STALLMAN, Richard M. **Free software, free society**: selected essays of Richard M. Stallman. 3. ed. Boston: Free Software Foundation, 2015."
+ },
+ "raymond2001": {
+  "autor": "Raymond",
+  "ano": "2001",
+  "ref": "RAYMOND, Eric S. **The cathedral and the bazaar**: musings on Linux and open source by an accidental revolutionary. Ed. rev. Sebastopol: O'Reilly, 2001."
+ },
+ "torvalds2001": {
+  "autor": "Torvalds; Diamond",
+  "ano": "2001",
+  "ref": "TORVALDS, Linus; DIAMOND, David. **Só por prazer**: Linux, os bastidores da sua criação. Rio de Janeiro: Campus, 2001.",
+  "narr": "Torvalds e Diamond"
+ },
+ "ferreira2008": {
+  "autor": "Ferreira",
+  "ano": "2008",
+  "ref": "FERREIRA, Rubem E. **Linux**: guia do administrador do sistema. 2. ed. São Paulo: Novatec, 2008."
+ },
+ "silveira2004": {
+  "autor": "Silveira",
+  "ano": "2004",
+  "ref": "SILVEIRA, Sérgio Amadeu da. **Software livre**: a luta pela liberdade do conhecimento. São Paulo: Fundação Perseu Abramo, 2004."
+ },
+ "negus2020": {
+  "autor": "Negus",
+  "ano": "2020",
+  "ref": "NEGUS, Christopher. **Linux bible**. 10. ed. Indianapolis: Wiley, 2020."
+ },
+ "sobell2017": {
+  "autor": "Sobell; Helmke",
+  "ano": "2017",
+  "ref": "SOBELL, Mark G.; HELMKE, Matthew. **A practical guide to Linux commands, editors, and shell programming**. 4. ed. Boston: Addison-Wesley, 2017.",
+  "narr": "Sobell e Helmke"
+ },
+ "hertzog2022": {
+  "autor": "Hertzog; Mas",
+  "ano": "[2022?]",
+  "ref": "HERTZOG, Raphaël; MAS, Roland. **The Debian administrator's handbook**: Debian Bullseye from discovery to mastery. [*S. l.*]: Freexian, [2022?]. Disponível em: https://debian-handbook.info/. Acesso em: 4 dez. 2026.",
+  "narr": "Hertzog e Mas"
+ },
+ "portnoy2016": {
+  "autor": "Portnoy",
+  "ano": "2016",
+  "ref": "PORTNOY, Matthew. **Virtualization essentials**. 2. ed. Indianapolis: Sybex, 2016."
+ },
+ "jargas2008": {
+  "autor": "Jargas",
+  "ano": "2008",
+  "ref": "JARGAS, Aurelio Marinho. **Shell script profissional**. São Paulo: Novatec, 2008."
+ },
+ "newham2005": {
+  "autor": "Newham; Rosenblatt",
+  "ano": "2005",
+  "ref": "NEWHAM, Cameron; ROSENBLATT, Bill. **Learning the bash shell**. 3. ed. Sebastopol: O'Reilly, 2005.",
+  "narr": "Newham e Rosenblatt"
+ },
+ "robbins2021": {
+  "autor": "Robbins; Hannah",
+  "ano": "2021",
+  "ref": "ROBBINS, Arnold; HANNAH, Elbert. **Learning the vi and Vim editors**. 8. ed. Sebastopol: O'Reilly, 2021.",
+  "narr": "Robbins e Hannah"
+ },
+ "barrett2024": {
+  "autor": "Barrett",
+  "ano": "2024",
+  "ref": "BARRETT, Daniel J. **Linux pocket guide**. 4. ed. Sebastopol: O'Reilly, 2024."
+ },
+ "kurose2021": {
+  "autor": "Kurose; Ross",
+  "ano": "2021",
+  "ref": "KUROSE, James F.; ROSS, Keith W. **Redes de computadores e a internet**: uma abordagem top-down. 8. ed. Porto Alegre: Bookman, 2021.",
+  "narr": "Kurose e Ross"
+ },
+ "weber2004": {
+  "autor": "Weber",
+  "ano": "2004",
+  "ref": "WEBER, Steven. **The success of open source**. Cambridge, MA: Harvard University Press, 2004."
+ },
+ "brasil1996": {
+  "autor": "Brasil",
+  "ano": "1996",
+  "ref": "BRASIL. **Lei nº 9.394, de 20 de dezembro de 1996**. Estabelece as diretrizes e bases da educação nacional. Brasília, DF: Presidência da República, 1996. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9394.htm. Acesso em: 4 dez. 2026."
+ },
+ "brasil1998a": {
+  "autor": "Brasil",
+  "ano": "1998a",
+  "ref": "BRASIL. **Lei nº 9.609, de 19 de fevereiro de 1998**. Dispõe sobre a proteção da propriedade intelectual de programa de computador, sua comercialização no País, e dá outras providências. Brasília, DF: Presidência da República, 1998a. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9609.htm. Acesso em: 4 dez. 2026."
+ },
+ "brasil1998b": {
+  "autor": "Brasil",
+  "ano": "1998b",
+  "ref": "BRASIL. **Lei nº 9.610, de 19 de fevereiro de 1998**. Altera, atualiza e consolida a legislação sobre direitos autorais e dá outras providências. Brasília, DF: Presidência da República, 1998b. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9610.htm. Acesso em: 4 dez. 2026."
+ },
+ "brasil2004": {
+  "autor": "Brasil",
+  "ano": "2004",
+  "ref": "BRASIL. **Decreto nº 5.154, de 23 de julho de 2004**. Regulamenta o § 2º do art. 36 e os arts. 39 a 41 da Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, e dá outras providências. Brasília, DF: Presidência da República, 2004. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5154.htm. Acesso em: 4 dez. 2026."
+ },
+ "brasil2018": {
+  "autor": "Brasil",
+  "ano": "2018",
+  "ref": "BRASIL. **Lei nº 13.709, de 14 de agosto de 2018**. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 4 dez. 2026."
+ },
+ "brasil_spb": {
+  "autor": "Brasil",
+  "ano": "2026",
+  "ref": "BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. **Software Público Brasileiro**. Brasília, DF: MGI, 2026. Disponível em: https://www.gov.br/governodigital/pt-br/software-publico. Acesso em: 4 dez. 2026."
+ },
+ "fsf_freesw": {
+  "autor": "Free Software Foundation",
+  "ano": "2026a",
+  "ref": "FREE SOFTWARE FOUNDATION. **O que é o software livre?**. Boston: FSF, 2026a. Disponível em: https://www.gnu.org/philosophy/free-sw.pt-br.html. Acesso em: 4 dez. 2026."
+ },
+ "fsf_licencas": {
+  "autor": "Free Software Foundation",
+  "ano": "2026b",
+  "ref": "FREE SOFTWARE FOUNDATION. **Várias licenças e comentários sobre elas**. Boston: FSF, 2026b. Disponível em: https://www.gnu.org/licenses/license-list.pt-br.html. Acesso em: 4 dez. 2026."
+ },
+ "fsf_gpl3": {
+  "autor": "Free Software Foundation",
+  "ano": "2007",
+  "ref": "FREE SOFTWARE FOUNDATION. **GNU General Public License**: version 3. Boston: FSF, 2007. Disponível em: https://www.gnu.org/licenses/gpl-3.0.html. Acesso em: 4 dez. 2026."
+ },
+ "fsf_gpl2": {
+  "autor": "Free Software Foundation",
+  "ano": "1991",
+  "ref": "FREE SOFTWARE FOUNDATION. **GNU General Public License**: version 2. Boston: FSF, 1991. Disponível em: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html. Acesso em: 4 dez. 2026."
+ },
+ "stallman_gnulinux": {
+  "autor": "Stallman",
+  "ano": "2026a",
+  "ref": "STALLMAN, Richard M. **Linux e o sistema GNU**. Boston: Free Software Foundation, 2026a. Disponível em: https://www.gnu.org/gnu/linux-and-gnu.pt-br.html. Acesso em: 4 dez. 2026."
+ },
+ "stallman_projeto": {
+  "autor": "Stallman",
+  "ano": "2026b",
+  "ref": "STALLMAN, Richard M. **O Projeto GNU**. Boston: Free Software Foundation, 2026b. Disponível em: https://www.gnu.org/gnu/thegnuproject.pt-br.html. Acesso em: 4 dez. 2026."
+ },
+ "osi_osd": {
+  "autor": "Open Source Initiative",
+  "ano": "2007",
+  "ref": "OPEN SOURCE INITIATIVE. **The open source definition**. [*S. l.*]: OSI, 2007. Disponível em: https://opensource.org/osd. Acesso em: 4 dez. 2026."
+ },
+ "debian_sobre": {
+  "autor": "Debian",
+  "ano": "2026a",
+  "ref": "DEBIAN. **Sobre o Debian**. [*S. l.*]: Software in the Public Interest, 2026a. Disponível em: https://www.debian.org/intro/about.pt.html. Acesso em: 4 dez. 2026."
+ },
+ "debian_contrato": {
+  "autor": "Debian",
+  "ano": "2022",
+  "ref": "DEBIAN. **Contrato social Debian**: versão 1.2. [*S. l.*]: Software in the Public Interest, 2022. Disponível em: https://www.debian.org/social_contract.pt.html. Acesso em: 4 dez. 2026."
+ },
+ "debian_releases": {
+  "autor": "Debian",
+  "ano": "2026b",
+  "ref": "DEBIAN. **Versões do Debian**. [*S. l.*]: Software in the Public Interest, 2026b. Disponível em: https://www.debian.org/releases/index.pt.html. Acesso em: 4 dez. 2026."
+ },
+ "debian_install": {
+  "autor": "Debian",
+  "ano": "2026c",
+  "ref": "DEBIAN. **Guia de instalação do Debian GNU/Linux**. [*S. l.*]: Software in the Public Interest, 2026c. Disponível em: https://www.debian.org/releases/stable/amd64/index.pt.html. Acesso em: 4 dez. 2026."
+ },
+ "debian_reference": {
+  "autor": "Aoki",
+  "ano": "2026",
+  "ref": "AOKI, Osamu. **Referência Debian**. [*S. l.*]: Debian, 2026. Disponível em: https://www.debian.org/doc/manuals/debian-reference/index.pt.html. Acesso em: 4 dez. 2026."
+ },
+ "debian_apt": {
+  "autor": "Debian",
+  "ano": "2026d",
+  "ref": "DEBIAN. **apt(8)**: interface de linha de comando do gerenciador de pacotes. [*S. l.*]: Debian, 2026d. Disponível em: https://manpages.debian.org/stable/apt/apt.8.pt.html. Acesso em: 4 dez. 2026."
+ },
+ "debian_secureapt": {
+  "autor": "Debian",
+  "ano": "2026e",
+  "ref": "DEBIAN. **SecureApt**. [*S. l.*]: Debian Wiki, 2026e. Disponível em: https://wiki.debian.org/SecureApt. Acesso em: 4 dez. 2026."
+ },
+ "ubuntu_ciclo": {
+  "autor": "Canonical",
+  "ano": "2026a",
+  "ref": "CANONICAL. **Ubuntu release cycle**. London: Canonical, 2026a. Disponível em: https://ubuntu.com/about/release-cycle. Acesso em: 4 dez. 2026."
+ },
+ "ubuntu_docs": {
+  "autor": "Canonical",
+  "ano": "2026b",
+  "ref": "CANONICAL. **Official Ubuntu documentation**. London: Canonical, 2026b. Disponível em: https://help.ubuntu.com/. Acesso em: 4 dez. 2026."
+ },
+ "fedora_docs": {
+  "autor": "Fedora Project",
+  "ano": "2026a",
+  "ref": "FEDORA PROJECT. **Fedora documentation**. [*S. l.*]: Fedora Project, 2026a. Disponível em: https://docs.fedoraproject.org/. Acesso em: 4 dez. 2026."
+ },
+ "fedora_ciclo": {
+  "autor": "Fedora Project",
+  "ano": "2026b",
+  "ref": "FEDORA PROJECT. **Fedora Linux release life cycle**. [*S. l.*]: Fedora Project, 2026b. Disponível em: https://docs.fedoraproject.org/en-US/releases/lifecycle/. Acesso em: 4 dez. 2026."
+ },
+ "centos_eol": {
+  "autor": "CentOS Project",
+  "ano": "2024",
+  "ref": "CENTOS PROJECT. **CentOS Linux EOL**. [*S. l.*]: CentOS Project, 2024. Disponível em: https://www.centos.org/centos-linux-eol/. Acesso em: 4 dez. 2026."
+ },
+ "centos_stream": {
+  "autor": "CentOS Project",
+  "ano": "2026",
+  "ref": "CENTOS PROJECT. **CentOS Stream**. [*S. l.*]: CentOS Project, 2026. Disponível em: https://www.centos.org/centos-stream/. Acesso em: 4 dez. 2026."
+ },
+ "fhs2015": {
+  "autor": "Linux Foundation",
+  "ano": "2015",
+  "ref": "LINUX FOUNDATION. **Filesystem hierarchy standard**: version 3.0. [*S. l.*]: Linux Foundation, 2015. Disponível em: https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html. Acesso em: 4 dez. 2026."
+ },
+ "kernel_org": {
+  "autor": "Linux Kernel Organization",
+  "ano": "2026",
+  "ref": "LINUX KERNEL ORGANIZATION. **The Linux kernel archives**. [*S. l.*]: Linux Kernel Organization, 2026. Disponível em: https://www.kernel.org/. Acesso em: 4 dez. 2026."
+ },
+ "manpages": {
+  "autor": "Kerrisk",
+  "ano": "2026",
+  "ref": "KERRISK, Michael. **The Linux man-pages project**. [*S. l.*]: Linux Kernel Organization, 2026. Disponível em: https://www.kernel.org/doc/man-pages/. Acesso em: 4 dez. 2026."
+ },
+ "bash_manual": {
+  "autor": "Free Software Foundation",
+  "ano": "2026c",
+  "ref": "FREE SOFTWARE FOUNDATION. **GNU Bash reference manual**. Boston: FSF, 2026c. Disponível em: https://www.gnu.org/software/bash/manual/bash.html. Acesso em: 4 dez. 2026."
+ },
+ "coreutils_manual": {
+  "autor": "Free Software Foundation",
+  "ano": "2026d",
+  "ref": "FREE SOFTWARE FOUNDATION. **GNU Coreutils manual**. Boston: FSF, 2026d. Disponível em: https://www.gnu.org/software/coreutils/manual/coreutils.html. Acesso em: 4 dez. 2026."
+ },
+ "tar_manual": {
+  "autor": "Free Software Foundation",
+  "ano": "2026e",
+  "ref": "FREE SOFTWARE FOUNDATION. **GNU tar manual**. Boston: FSF, 2026e. Disponível em: https://www.gnu.org/software/tar/manual/. Acesso em: 4 dez. 2026."
+ },
+ "grub_manual": {
+  "autor": "Free Software Foundation",
+  "ano": "2026f",
+  "ref": "FREE SOFTWARE FOUNDATION. **GNU GRUB manual**. Boston: FSF, 2026f. Disponível em: https://www.gnu.org/software/grub/manual/grub/grub.html. Acesso em: 4 dez. 2026."
+ },
+ "virtualbox_manual": {
+  "autor": "Oracle",
+  "ano": "2026",
+  "ref": "ORACLE. **Oracle VirtualBox: user guide**. Austin: Oracle, 2026. Disponível em: https://www.virtualbox.org/manual/. Acesso em: 4 dez. 2026."
+ },
+ "qemu_docs": {
+  "autor": "QEMU Project",
+  "ano": "2026",
+  "ref": "QEMU PROJECT. **QEMU documentation**. [*S. l.*]: QEMU Project, 2026. Disponível em: https://www.qemu.org/docs/master/. Acesso em: 4 dez. 2026."
+ },
+ "gnome_help": {
+  "autor": "GNOME Project",
+  "ano": "2026",
+  "ref": "GNOME PROJECT. **GNOME help**. [*S. l.*]: GNOME Foundation, 2026. Disponível em: https://help.gnome.org/. Acesso em: 4 dez. 2026."
+ },
+ "kde_plasma": {
+  "autor": "KDE",
+  "ano": "2026",
+  "ref": "KDE. **Plasma**. Berlin: KDE e.V., 2026. Disponível em: https://kde.org/pt-br/plasma-desktop/. Acesso em: 4 dez. 2026."
+ },
+ "xfce_docs": {
+  "autor": "Xfce Development Team",
+  "ano": "2026",
+  "ref": "XFCE DEVELOPMENT TEAM. **Xfce documentation**. [*S. l.*]: Xfce, 2026. Disponível em: https://docs.xfce.org/. Acesso em: 4 dez. 2026."
+ },
+ "flatpak_docs": {
+  "autor": "Flatpak Team",
+  "ano": "2026",
+  "ref": "FLATPAK TEAM. **Flatpak documentation**. [*S. l.*]: Flatpak, 2026. Disponível em: https://docs.flatpak.org/. Acesso em: 4 dez. 2026."
+ },
+ "snap_docs": {
+  "autor": "Canonical",
+  "ano": "2026c",
+  "ref": "CANONICAL. **Snap documentation**. London: Canonical, 2026c. Disponível em: https://snapcraft.io/docs. Acesso em: 4 dez. 2026."
+ },
+ "certbr": {
+  "autor": "CERT.br",
+  "ano": "2026",
+  "ref": "CENTRO DE ESTUDOS, RESPOSTA E TRATAMENTO DE INCIDENTES DE SEGURANÇA NO BRASIL (CERT.br). **Cartilha de segurança para internet**. São Paulo: NIC.br, 2026. Disponível em: https://cartilha.cert.br/. Acesso em: 4 dez. 2026."
+ },
+ "lpi_essentials": {
+  "autor": "Linux Professional Institute",
+  "ano": "2026a",
+  "ref": "LINUX PROFESSIONAL INSTITUTE. **Linux Essentials**. Toronto: LPI, 2026a. Disponível em: https://www.lpi.org/pt-br/our-certifications/linux-essentials-overview/. Acesso em: 4 dez. 2026."
+ },
+ "lpi_lpic1": {
+  "autor": "Linux Professional Institute",
+  "ano": "2026b",
+  "ref": "LINUX PROFESSIONAL INSTITUTE. **LPIC-1**. Toronto: LPI, 2026b. Disponível em: https://www.lpi.org/pt-br/our-certifications/lpic-1-overview/. Acesso em: 4 dez. 2026."
+ },
+ "systemd_docs": {
+  "autor": "systemd Project",
+  "ano": "2026",
+  "ref": "SYSTEMD PROJECT. **systemd: system and service manager**. [*S. l.*]: systemd Project, 2026. Disponível em: https://systemd.io/. Acesso em: 4 dez. 2026."
+ },
+ "openssh": {
+  "autor": "OpenBSD Project",
+  "ano": "2026",
+  "ref": "OPENBSD PROJECT. **OpenSSH**. [*S. l.*]: OpenBSD Foundation, 2026. Disponível em: https://www.openssh.com/. Acesso em: 4 dez. 2026."
+ },
+ "posix2018": {
+  "autor": "The Open Group",
+  "ano": "2018",
+  "ref": "THE OPEN GROUP. **The Open Group base specifications issue 7, 2018 edition**: IEEE Std 1003.1-2017. [*S. l.*]: IEEE: The Open Group, 2018. Disponível em: https://pubs.opengroup.org/onlinepubs/9699919799/. Acesso em: 4 dez. 2026."
+ },
+ "rfc1918": {
+  "autor": "Rekhter *et al.*",
+  "ano": "1996",
+  "ref": "REKHTER, Yakov *et al.* **Address allocation for private internets**. [*S. l.*]: Internet Engineering Task Force, 1996. (RFC 1918). Disponível em: https://www.rfc-editor.org/rfc/rfc1918. Acesso em: 4 dez. 2026.",
+  "narr": "Rekhter *et al.*"
+ }
+}

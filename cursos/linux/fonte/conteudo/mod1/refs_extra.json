@@ -1,0 +1,18 @@
+{
+  "m1_brasil2020": {
+    "autor": "Brasil",
+    "ano": "2020",
+    "ref": "BRASIL. **Lei nº 14.063, de 23 de setembro de 2020**. Dispõe sobre o uso de assinaturas eletrônicas em interações com entes públicos, em atos de pessoas jurídicas e em questões de saúde e sobre as licenças de softwares desenvolvidos por entes públicos. Brasília, DF: Presidência da República, 2020. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm. Acesso em: 4 dez. 2026."
+  },
+  "m1_tse2019": {
+    "autor": "Tribunal Superior Eleitoral",
+    "narr": "Tribunal Superior Eleitoral",
+    "ano": "2019",
+    "ref": "TRIBUNAL SUPERIOR ELEITORAL. **TSE celebra aniversário de 10 anos de uso do Linux na urna eletrônica**. Brasília, DF: TSE, 2019. Disponível em: https://www.tse.jus.br/comunicacao/noticias/2019/Maio/tse-celebra-aniversario-de-10-anos-de-uso-do-linux-na-urna-eletronica. Acesso em: 4 dez. 2026."
+  },
+  "m1_brasil2003": {
+    "autor": "Brasil",
+    "ano": "2003",
+    "ref": "BRASIL. **Decreto de 29 de outubro de 2003**. Institui Comitês Técnicos do Comitê Executivo do Governo Eletrônico e dá outras providências. Brasília, DF: Presidência da República, 2003. Disponível em: https://www.planalto.gov.br/ccivil_03/dnn/2003/Dnn10007.htm. Acesso em: 4 dez. 2026."
+  }
+}

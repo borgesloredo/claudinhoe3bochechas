@@ -1,0 +1,71 @@
+# Banco de referências (chave → citação → referência)
+
+- `tanenbaum2016` → (Tanenbaum; Bos, 2016) → TANENBAUM, Andrew S.; BOS, Herbert. **Sistemas operacionais modernos**. 4. ed. São Paulo: Pearson Education do Brasil, 2016.
+- `silberschatz2015` → (Silberschatz; Galvin; Gagne, 2015) → SILBERSCHATZ, Abraham; GALVIN, Peter Baer; GAGNE, Greg. **Fundamentos de sistemas operacionais**. 9. ed. Rio de Janeiro: LTC, 2015.
+- `machado2013` → (Machado; Maia, 2013) → MACHADO, Francis Berenger; MAIA, Luiz Paulo. **Arquitetura de sistemas operacionais**. 5. ed. Rio de Janeiro: LTC, 2013.
+- `nemeth2007` → (Nemeth; Snyder; Hein, 2007) → NEMETH, Evi; SNYDER, Garth; HEIN, Trent R. **Manual completo do Linux**: guia do administrador. 2. ed. São Paulo: Pearson Prentice Hall, 2007.
+- `nemeth2018` → (Nemeth *et al.*, 2018) → NEMETH, Evi *et al.* **UNIX and Linux system administration handbook**. 5. ed. Boston: Addison-Wesley, 2018.
+- `shotts2019` → (Shotts, 2019) → SHOTTS, William. **The Linux command line**: a complete introduction. 2. ed. San Francisco: No Starch Press, 2019.
+- `ward2021` → (Ward, 2021) → WARD, Brian. **How Linux works**: what every superuser should know. 3. ed. San Francisco: No Starch Press, 2021.
+- `stallman2015` → (Stallman, 2015) → STALLMAN, Richard M. **Free software, free society**: selected essays of Richard M. Stallman. 3. ed. Boston: Free Software Foundation, 2015.
+- `raymond2001` → (Raymond, 2001) → RAYMOND, Eric S. **The cathedral and the bazaar**: musings on Linux and open source by an accidental revolutionary. Ed. rev. Sebastopol: O'Reilly, 2001.
+- `torvalds2001` → (Torvalds; Diamond, 2001) → TORVALDS, Linus; DIAMOND, David. **Só por prazer**: Linux, os bastidores da sua criação. Rio de Janeiro: Campus, 2001.
+- `ferreira2008` → (Ferreira, 2008) → FERREIRA, Rubem E. **Linux**: guia do administrador do sistema. 2. ed. São Paulo: Novatec, 2008.
+- `silveira2004` → (Silveira, 2004) → SILVEIRA, Sérgio Amadeu da. **Software livre**: a luta pela liberdade do conhecimento. São Paulo: Fundação Perseu Abramo, 2004.
+- `negus2020` → (Negus, 2020) → NEGUS, Christopher. **Linux bible**. 10. ed. Indianapolis: Wiley, 2020.
+- `sobell2017` → (Sobell; Helmke, 2017) → SOBELL, Mark G.; HELMKE, Matthew. **A practical guide to Linux commands, editors, and shell programming**. 4. ed. Boston: Addison-Wesley, 2017.
+- `hertzog2022` → (Hertzog; Mas, [2022?]) → HERTZOG, Raphaël; MAS, Roland. **The Debian administrator's handbook**: Debian Bullseye from discovery to mastery. [*S. l.*]: Freexian, [2022?]. Disponível em: https://debian-handbook.info/. Acesso em: 4 dez. 2026.
+- `portnoy2016` → (Portnoy, 2016) → PORTNOY, Matthew. **Virtualization essentials**. 2. ed. Indianapolis: Sybex, 2016.
+- `jargas2008` → (Jargas, 2008) → JARGAS, Aurelio Marinho. **Shell script profissional**. São Paulo: Novatec, 2008.
+- `newham2005` → (Newham; Rosenblatt, 2005) → NEWHAM, Cameron; ROSENBLATT, Bill. **Learning the bash shell**. 3. ed. Sebastopol: O'Reilly, 2005.
+- `robbins2021` → (Robbins; Hannah, 2021) → ROBBINS, Arnold; HANNAH, Elbert. **Learning the vi and Vim editors**. 8. ed. Sebastopol: O'Reilly, 2021.
+- `barrett2024` → (Barrett, 2024) → BARRETT, Daniel J. **Linux pocket guide**. 4. ed. Sebastopol: O'Reilly, 2024.
+- `kurose2021` → (Kurose; Ross, 2021) → KUROSE, James F.; ROSS, Keith W. **Redes de computadores e a internet**: uma abordagem top-down. 8. ed. Porto Alegre: Bookman, 2021.
+- `weber2004` → (Weber, 2004) → WEBER, Steven. **The success of open source**. Cambridge, MA: Harvard University Press, 2004.
+- `brasil1996` → (Brasil, 1996) → BRASIL. **Lei nº 9.394, de 20 de dezembro de 1996**. Estabelece as diretrizes e bases da educação nacional. Brasília, DF: Presidência da República, 1996. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9394.htm. Acesso em: 4 dez. 2026.
+- `brasil1998a` → (Brasil, 1998a) → BRASIL. **Lei nº 9.609, de 19 de fevereiro de 1998**. Dispõe sobre a proteção da propriedade intelectual de programa de computador, sua comercialização no País, e dá outras providências. Brasília, DF: Presidência da República, 1998a. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9609.htm. Acesso em: 4 dez. 2026.
+- `brasil1998b` → (Brasil, 1998b) → BRASIL. **Lei nº 9.610, de 19 de fevereiro de 1998**. Altera, atualiza e consolida a legislação sobre direitos autorais e dá outras providências. Brasília, DF: Presidência da República, 1998b. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9610.htm. Acesso em: 4 dez. 2026.
+- `brasil2004` → (Brasil, 2004) → BRASIL. **Decreto nº 5.154, de 23 de julho de 2004**. Regulamenta o § 2º do art. 36 e os arts. 39 a 41 da Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, e dá outras providências. Brasília, DF: Presidência da República, 2004. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5154.htm. Acesso em: 4 dez. 2026.
+- `brasil2018` → (Brasil, 2018) → BRASIL. **Lei nº 13.709, de 14 de agosto de 2018**. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 4 dez. 2026.
+- `brasil_spb` → (Brasil, 2026) → BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. **Software Público Brasileiro**. Brasília, DF: MGI, 2026. Disponível em: https://www.gov.br/governodigital/pt-br/software-publico. Acesso em: 4 dez. 2026.
+- `fsf_freesw` → (Free Software Foundation, 2026a) → FREE SOFTWARE FOUNDATION. **O que é o software livre?**. Boston: FSF, 2026a. Disponível em: https://www.gnu.org/philosophy/free-sw.pt-br.html. Acesso em: 4 dez. 2026.
+- `fsf_licencas` → (Free Software Foundation, 2026b) → FREE SOFTWARE FOUNDATION. **Várias licenças e comentários sobre elas**. Boston: FSF, 2026b. Disponível em: https://www.gnu.org/licenses/license-list.pt-br.html. Acesso em: 4 dez. 2026.
+- `fsf_gpl3` → (Free Software Foundation, 2007) → FREE SOFTWARE FOUNDATION. **GNU General Public License**: version 3. Boston: FSF, 2007. Disponível em: https://www.gnu.org/licenses/gpl-3.0.html. Acesso em: 4 dez. 2026.
+- `fsf_gpl2` → (Free Software Foundation, 1991) → FREE SOFTWARE FOUNDATION. **GNU General Public License**: version 2. Boston: FSF, 1991. Disponível em: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html. Acesso em: 4 dez. 2026.
+- `stallman_gnulinux` → (Stallman, 2026a) → STALLMAN, Richard M. **Linux e o sistema GNU**. Boston: Free Software Foundation, 2026a. Disponível em: https://www.gnu.org/gnu/linux-and-gnu.pt-br.html. Acesso em: 4 dez. 2026.
+- `stallman_projeto` → (Stallman, 2026b) → STALLMAN, Richard M. **O Projeto GNU**. Boston: Free Software Foundation, 2026b. Disponível em: https://www.gnu.org/gnu/thegnuproject.pt-br.html. Acesso em: 4 dez. 2026.
+- `osi_osd` → (Open Source Initiative, 2007) → OPEN SOURCE INITIATIVE. **The open source definition**. [*S. l.*]: OSI, 2007. Disponível em: https://opensource.org/osd. Acesso em: 4 dez. 2026.
+- `debian_sobre` → (Debian, 2026a) → DEBIAN. **Sobre o Debian**. [*S. l.*]: Software in the Public Interest, 2026a. Disponível em: https://www.debian.org/intro/about.pt.html. Acesso em: 4 dez. 2026.
+- `debian_contrato` → (Debian, 2022) → DEBIAN. **Contrato social Debian**: versão 1.2. [*S. l.*]: Software in the Public Interest, 2022. Disponível em: https://www.debian.org/social_contract.pt.html. Acesso em: 4 dez. 2026.
+- `debian_releases` → (Debian, 2026b) → DEBIAN. **Versões do Debian**. [*S. l.*]: Software in the Public Interest, 2026b. Disponível em: https://www.debian.org/releases/index.pt.html. Acesso em: 4 dez. 2026.
+- `debian_install` → (Debian, 2026c) → DEBIAN. **Guia de instalação do Debian GNU/Linux**. [*S. l.*]: Software in the Public Interest, 2026c. Disponível em: https://www.debian.org/releases/stable/amd64/index.pt.html. Acesso em: 4 dez. 2026.
+- `debian_reference` → (Aoki, 2026) → AOKI, Osamu. **Referência Debian**. [*S. l.*]: Debian, 2026. Disponível em: https://www.debian.org/doc/manuals/debian-reference/index.pt.html. Acesso em: 4 dez. 2026.
+- `debian_apt` → (Debian, 2026d) → DEBIAN. **apt(8)**: interface de linha de comando do gerenciador de pacotes. [*S. l.*]: Debian, 2026d. Disponível em: https://manpages.debian.org/stable/apt/apt.8.pt.html. Acesso em: 4 dez. 2026.
+- `debian_secureapt` → (Debian, 2026e) → DEBIAN. **SecureApt**. [*S. l.*]: Debian Wiki, 2026e. Disponível em: https://wiki.debian.org/SecureApt. Acesso em: 4 dez. 2026.
+- `ubuntu_ciclo` → (Canonical, 2026a) → CANONICAL. **Ubuntu release cycle**. London: Canonical, 2026a. Disponível em: https://ubuntu.com/about/release-cycle. Acesso em: 4 dez. 2026.
+- `ubuntu_docs` → (Canonical, 2026b) → CANONICAL. **Official Ubuntu documentation**. London: Canonical, 2026b. Disponível em: https://help.ubuntu.com/. Acesso em: 4 dez. 2026.
+- `fedora_docs` → (Fedora Project, 2026a) → FEDORA PROJECT. **Fedora documentation**. [*S. l.*]: Fedora Project, 2026a. Disponível em: https://docs.fedoraproject.org/. Acesso em: 4 dez. 2026.
+- `fedora_ciclo` → (Fedora Project, 2026b) → FEDORA PROJECT. **Fedora Linux release life cycle**. [*S. l.*]: Fedora Project, 2026b. Disponível em: https://docs.fedoraproject.org/en-US/releases/lifecycle/. Acesso em: 4 dez. 2026.
+- `centos_eol` → (CentOS Project, 2024) → CENTOS PROJECT. **CentOS Linux EOL**. [*S. l.*]: CentOS Project, 2024. Disponível em: https://www.centos.org/centos-linux-eol/. Acesso em: 4 dez. 2026.
+- `centos_stream` → (CentOS Project, 2026) → CENTOS PROJECT. **CentOS Stream**. [*S. l.*]: CentOS Project, 2026. Disponível em: https://www.centos.org/centos-stream/. Acesso em: 4 dez. 2026.
+- `fhs2015` → (Linux Foundation, 2015) → LINUX FOUNDATION. **Filesystem hierarchy standard**: version 3.0. [*S. l.*]: Linux Foundation, 2015. Disponível em: https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html. Acesso em: 4 dez. 2026.
+- `kernel_org` → (Linux Kernel Organization, 2026) → LINUX KERNEL ORGANIZATION. **The Linux kernel archives**. [*S. l.*]: Linux Kernel Organization, 2026. Disponível em: https://www.kernel.org/. Acesso em: 4 dez. 2026.
+- `manpages` → (Kerrisk, 2026) → KERRISK, Michael. **The Linux man-pages project**. [*S. l.*]: Linux Kernel Organization, 2026. Disponível em: https://www.kernel.org/doc/man-pages/. Acesso em: 4 dez. 2026.
+- `bash_manual` → (Free Software Foundation, 2026c) → FREE SOFTWARE FOUNDATION. **GNU Bash reference manual**. Boston: FSF, 2026c. Disponível em: https://www.gnu.org/software/bash/manual/bash.html. Acesso em: 4 dez. 2026.
+- `coreutils_manual` → (Free Software Foundation, 2026d) → FREE SOFTWARE FOUNDATION. **GNU Coreutils manual**. Boston: FSF, 2026d. Disponível em: https://www.gnu.org/software/coreutils/manual/coreutils.html. Acesso em: 4 dez. 2026.
+- `tar_manual` → (Free Software Foundation, 2026e) → FREE SOFTWARE FOUNDATION. **GNU tar manual**. Boston: FSF, 2026e. Disponível em: https://www.gnu.org/software/tar/manual/. Acesso em: 4 dez. 2026.
+- `grub_manual` → (Free Software Foundation, 2026f) → FREE SOFTWARE FOUNDATION. **GNU GRUB manual**. Boston: FSF, 2026f. Disponível em: https://www.gnu.org/software/grub/manual/grub/grub.html. Acesso em: 4 dez. 2026.
+- `virtualbox_manual` → (Oracle, 2026) → ORACLE. **Oracle VirtualBox: user guide**. Austin: Oracle, 2026. Disponível em: https://www.virtualbox.org/manual/. Acesso em: 4 dez. 2026.
+- `qemu_docs` → (QEMU Project, 2026) → QEMU PROJECT. **QEMU documentation**. [*S. l.*]: QEMU Project, 2026. Disponível em: https://www.qemu.org/docs/master/. Acesso em: 4 dez. 2026.
+- `gnome_help` → (GNOME Project, 2026) → GNOME PROJECT. **GNOME help**. [*S. l.*]: GNOME Foundation, 2026. Disponível em: https://help.gnome.org/. Acesso em: 4 dez. 2026.
+- `kde_plasma` → (KDE, 2026) → KDE. **Plasma**. Berlin: KDE e.V., 2026. Disponível em: https://kde.org/pt-br/plasma-desktop/. Acesso em: 4 dez. 2026.
+- `xfce_docs` → (Xfce Development Team, 2026) → XFCE DEVELOPMENT TEAM. **Xfce documentation**. [*S. l.*]: Xfce, 2026. Disponível em: https://docs.xfce.org/. Acesso em: 4 dez. 2026.
+- `flatpak_docs` → (Flatpak Team, 2026) → FLATPAK TEAM. **Flatpak documentation**. [*S. l.*]: Flatpak, 2026. Disponível em: https://docs.flatpak.org/. Acesso em: 4 dez. 2026.
+- `snap_docs` → (Canonical, 2026c) → CANONICAL. **Snap documentation**. London: Canonical, 2026c. Disponível em: https://snapcraft.io/docs. Acesso em: 4 dez. 2026.
+- `certbr` → (CERT.br, 2026) → CENTRO DE ESTUDOS, RESPOSTA E TRATAMENTO DE INCIDENTES DE SEGURANÇA NO BRASIL (CERT.br). **Cartilha de segurança para internet**. São Paulo: NIC.br, 2026. Disponível em: https://cartilha.cert.br/. Acesso em: 4 dez. 2026.
+- `lpi_essentials` → (Linux Professional Institute, 2026a) → LINUX PROFESSIONAL INSTITUTE. **Linux Essentials**. Toronto: LPI, 2026a. Disponível em: https://www.lpi.org/pt-br/our-certifications/linux-essentials-overview/. Acesso em: 4 dez. 2026.
+- `lpi_lpic1` → (Linux Professional Institute, 2026b) → LINUX PROFESSIONAL INSTITUTE. **LPIC-1**. Toronto: LPI, 2026b. Disponível em: https://www.lpi.org/pt-br/our-certifications/lpic-1-overview/. Acesso em: 4 dez. 2026.
+- `systemd_docs` → (systemd Project, 2026) → SYSTEMD PROJECT. **systemd: system and service manager**. [*S. l.*]: systemd Project, 2026. Disponível em: https://systemd.io/. Acesso em: 4 dez. 2026.
+- `openssh` → (OpenBSD Project, 2026) → OPENBSD PROJECT. **OpenSSH**. [*S. l.*]: OpenBSD Foundation, 2026. Disponível em: https://www.openssh.com/. Acesso em: 4 dez. 2026.
+- `posix2018` → (The Open Group, 2018) → THE OPEN GROUP. **The Open Group base specifications issue 7, 2018 edition**: IEEE Std 1003.1-2017. [*S. l.*]: IEEE: The Open Group, 2018. Disponível em: https://pubs.opengroup.org/onlinepubs/9699919799/. Acesso em: 4 dez. 2026.
+- `rfc1918` → (Rekhter *et al.*, 1996) → REKHTER, Yakov *et al.* **Address allocation for private internets**. [*S. l.*]: Internet Engineering Task Force, 1996. (RFC 1918). Disponível em: https://www.rfc-editor.org/rfc/rfc1918. Acesso em: 4 dez. 2026.
