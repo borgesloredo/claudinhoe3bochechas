@@ -28,7 +28,7 @@ Observe a figura a seguir. Ela reúne as letras do alfabeto manual usado no Bras
 
 A primeira característica é que o alfabeto manual da Libras é feito com **uma única mão**. Há países em que a soletração usa as duas mãos, mas no Brasil basta uma. A segunda é que a maior parte das letras é **estática**: a mão assume uma forma e permanece parada por um instante. Algumas poucas letras, porém, têm **movimento**, como H, J, K, X, Z e Ç, e esse movimento faz parte da letra. A terceira característica é que várias letras lembram o desenho da letra escrita (observe C, L, O, V e W), enquanto outras não têm relação visual evidente com a escrita e precisam simplesmente ser aprendidas.
 
-Para compreender o lugar da datilologia na língua, vale recuperar um conceito que você viu no Módulo 1 e que será aprofundado mais adiante no curso: os sinais da Libras são formados pela combinação de parâmetros, entre eles a **configuração de mão**, o **ponto de articulação**, o **movimento**, a **orientação** da palma e as **expressões não manuais** (Ferreira-Brito, 1995; Quadros; Karnopp, 2004). Cada letra do alfabeto manual é, antes de tudo, uma configuração de mão. E essas mesmas configurações aparecem em centenas de sinais que nada têm a ver com letras. A mão em L, por exemplo, serve para soletrar a letra L, mas também participa de vários sinais. Isso significa que, ao aprender o alfabeto manual, você está fazendo duas coisas ao mesmo tempo: aprendendo a soletrar e treinando a mão para as formas que os sinais vão exigir.
+Para compreender o lugar da datilologia na língua, vale recuperar um conceito que você viu no Módulo 1 e que será aprofundado mais adiante no curso: os sinais da Libras são formados pela combinação de parâmetros, entre eles a **configuração de mão**, o **ponto de articulação**, o **movimento**, a **orientação** da palma e as **expressões não manuais** (Ferreira-Brito, 1995) e (Quadros; Karnopp, 2004). Cada letra do alfabeto manual é, antes de tudo, uma configuração de mão. E essas mesmas configurações aparecem em centenas de sinais que nada têm a ver com letras. A mão em L, por exemplo, serve para soletrar a letra L, mas também participa de vários sinais. Isso significa que, ao aprender o alfabeto manual, você está fazendo duas coisas ao mesmo tempo: aprendendo a soletrar e treinando a mão para as formas que os sinais vão exigir.
 
 !maos Algumas configurações do alfabeto manual que também aparecem em muitos sinais | A,B,C,L,O,S
 
@@ -138,7 +138,7 @@ A ideia de representar letras com as mãos é antiga e está ligada à história
 
 Os relatos históricos sobre a educação de surdos costumam começar no século XVI, na Espanha, com o monge beneditino Pedro Ponce de León, que se dedicou a ensinar filhos surdos de famílias nobres. Naquele contexto, saber ler, escrever e, se possível, falar era condição para que esses jovens pudessem herdar títulos e bens. Lacerda (1998), ao reconstituir a história das abordagens na educação de surdos, registra que os primeiros educadores utilizavam, entre outros recursos, alfabetos feitos com as mãos para dar acesso à escrita.
 
-No século seguinte, em 1620, o espanhol Juan Pablo Bonet publicou uma obra sobre o ensino de surdos na qual apresentava um alfabeto manual, com ilustrações das formas da mão para cada letra. Esse livro é considerado um marco porque fixou em papel um alfabeto de uma só mão que seria retomado, adaptado e difundido por outros educadores (Lacerda, 1998; Goldfeld, 1997).
+No século seguinte, em 1620, o espanhol Juan Pablo Bonet publicou uma obra sobre o ensino de surdos na qual apresentava um alfabeto manual, com ilustrações das formas da mão para cada letra. Esse livro é considerado um marco porque fixou em papel um alfabeto de uma só mão que seria retomado, adaptado e difundido por outros educadores (Lacerda, 1998) e (Goldfeld, 1997).
 
 ### A escola de Paris
 
@@ -287,7 +287,7 @@ Com a mão na posição correta, faça lentamente as seis configurações mostra
 
 ### Treino 3: primeiras palavras
 
-Com essas seis letras já é possível soletrar algumas palavras curtas. Faça cada uma delas três vezes, devagar e com ritmo constante: B-O-L-A, B-O-C-A, S-A-L, S-O-L, C-O-L-A, L-O-B-O, B-O-L-O, S-A-C-O, C-A-B-O, B-A-L-A, S-A-L-A, L-A-C-O, B-O-A, O-C-A. Em S-A-L-A e B-A-L-A, preste atenção para que o A apareça nitidamente duas vezes, com a letra L entre elas. Em S-A-L e S-O-L, cuide para que o polegar mude de lugar entre o S (à frente dos dedos) e o A (ao lado do indicador).
+Com essas seis letras já é possível soletrar algumas palavras curtas. Faça cada uma delas três vezes, devagar e com ritmo constante: B-O-L-A, B-O-C-A, S-A-L, S-O-L, C-O-L-A, L-O-B-O, B-O-L-O, S-A-C-O, C-A-B-O, B-A-L-A, S-A-L-A, L-O-B-A, B-O-A, O-C-A. Em S-A-L-A e B-A-L-A, preste atenção para que o A apareça nitidamente duas vezes, com a letra L entre elas. Em S-A-L e S-O-L, cuide para que o polegar mude de lugar entre o S (à frente dos dedos) e o A (ao lado do indicador).
 
 ### Treino 4: gravação em vídeo
 

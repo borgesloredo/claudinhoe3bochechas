@@ -14,7 +14,7 @@ Você chegou ao terceiro módulo do curso. Nos módulos anteriores, você conhec
 
 Pense no seu dia. Você diz "bom dia" ao porteiro, "oi, tudo bem?" à colega, "boa tarde" ao cliente que entra na loja, "tchau, até amanhã" ao sair do trabalho. São frases curtas, quase automáticas, mas que fazem um trabalho enorme: mostram que você viu a pessoa, que a reconhece e que está disponível para falar com ela. Quando essa pequena cerimônia não acontece, sentimos de imediato que algo está errado. Para muitas pessoas surdas, essa ausência é rotina: entram em um posto de saúde, em um banco ou em uma sala de aula e ninguém as cumprimenta na língua delas.
 
-É por isso que as saudações são o melhor ponto de partida para quem está aprendendo. Com meia dúzia de sinais bem feitos, um olhar atento e uma expressão facial acolhedora, você já consegue dizer a uma pessoa surda algo muito importante: "eu vejo você e estou tentando falar a sua língua". Esse gesto de respeito, no sentido social da palavra, costuma abrir portas mesmo quando o seu vocabulário ainda é pequeno.
+É por isso que as saudações são o melhor ponto de partida para quem está aprendendo. Com meia dúzia de sinais bem feitos, um olhar atento e uma expressão facial acolhedora, você já consegue dizer a uma pessoa surda algo muito importante: "eu vejo você e estou tentando falar a sua língua". Essa atitude de respeito costuma abrir portas mesmo quando o seu vocabulário ainda é pequeno.
 
 Nesta aula você vai aprender os sinais de cumprimento e de despedida mais usados, vai entender por que o olhar e o rosto fazem parte da saudação, vai conhecer as maneiras corretas de chamar a atenção de uma pessoa surda e vai treinar pequenas aberturas e fechamentos de conversa em situações de trabalho, de comércio e de saúde. Leia com calma, pare a cada bloco de sinais para praticar diante do espelho e, sempre que possível, confira o sinal em vídeo no Dicionário do INES, disponível em https://dicionario.ines.gov.br/ (INES, 2011).
 
@@ -334,7 +334,7 @@ Comentário: em "VOCÊ?", A aponta para B com o indicador e mantém as sobrancel
 - **A:** MAIS-OU-MENOS.
 - **B:** (expressão de preocupação) ABRAÇO.
 
-Comentário: a expressão facial conduz todo o diálogo. A surpresa de A aparece nos olhos arregalados e no sorriso aberto. A preocupação de B, na última linha, aparece nas sobrancelhas franzidas e na cabeça levemente inclinada para o lado. O sinal ABRAÇO, nesse contexto, funciona como um gesto de apoio.
+Comentário: a expressão facial conduz todo o diálogo. A surpresa de A aparece nos olhos arregalados e no sorriso aberto. A preocupação de B, na última linha, aparece nas sobrancelhas franzidas e na cabeça levemente inclinada para o lado. O sinal ABRAÇO, nesse contexto, funciona como uma demonstração de apoio.
 
 **Diálogo 3: fim do dia**
 
