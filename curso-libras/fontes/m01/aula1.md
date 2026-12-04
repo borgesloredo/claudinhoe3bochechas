@@ -248,7 +248,9 @@ A comunidade surda tem costumes próprios, que nascem da experiência visual. Ch
 
 > [SAIBA MAIS] Para conhecer a cultura surda pela voz de uma autora surda, a leitura indicada é Strobel (2008). A autora descreve os chamados artefatos culturais do povo surdo, como a experiência visual, a língua de sinais, a literatura surda e a vida social e esportiva, e analisa as imagens, muitas vezes equivocadas, que os ouvintes construíram sobre os surdos ao longo da história.
 
-## Por que aprender Libras
+## Por que aprender Libras e como este curso está organizado
+
+### Por que aprender Libras
 
 Cada estudante tem o seu motivo, e todos são legítimos. Reunimos, a seguir, os mais frequentes, para que você reconheça o seu e descubra outros.
 
@@ -264,7 +266,7 @@ Cada estudante tem o seu motivo, e todos são legítimos. Reunimos, a seguir, os
 
 > [ATENÇÃO] Concluir um curso básico não torna ninguém intérprete. Não aceite interpretar consultas médicas, audiências, depoimentos, provas ou reuniões importantes sem ter a formação exigida. Uma interpretação errada pode causar danos sérios à pessoa surda. Nesses casos, o correto é providenciar um profissional habilitado.
 
-## Como este curso está organizado
+### Como este curso está organizado
 
 Este é um curso livre, a distância e autoinstrucional. Isso quer dizer que você estuda no seu ritmo, com o apoio desta apostila, sem a presença de um professor ao vivo. Essa liberdade é uma vantagem e, ao mesmo tempo, um desafio: o seu progresso depende da sua organização e, sobretudo, da sua prática. Ninguém aprende uma língua apenas lendo sobre ela.
 

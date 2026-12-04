@@ -163,7 +163,7 @@ ENCONTRAR é um sinal em que cada mão representa uma pessoa: os dois indicadore
 
 ### A negação em Libras
 
-Observe o par TER e NÃO-TER. A forma negativa não é o sinal TER acompanhado de NÃO: é um sinal próprio, em que a negação está embutida no movimento. A literatura descreve esse fenômeno como incorporação da negação, presente em um grupo de sinais muito usados, e descreve também a negação feita pelo movimento da cabeça e pela expressão facial, que acompanha o sinal ou a frase inteira (Ferreira-Brito, 1995; Quadros; Karnopp, 2004).
+Observe o par TER e NÃO-TER. A forma negativa não é o sinal TER acompanhado de NÃO: é um sinal próprio, em que a negação está embutida no movimento. A literatura descreve esse fenômeno como incorporação da negação, presente em um grupo de sinais muito usados, e descreve também a negação feita pelo movimento da cabeça e pela expressão facial, que acompanha o sinal ou a frase inteira (Ferreira-Brito, 1995) e (Quadros; Karnopp, 2004).
 
 Na prática, você dispõe de três caminhos para negar:
 

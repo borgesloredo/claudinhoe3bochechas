@@ -50,7 +50,9 @@ Para você, estudante, os pares mínimos têm uma utilidade imediata: mostram qu
 
 > [ATENÇÃO] Ao aprender um sinal novo, não o copie "no geral". Confira os cinco parâmetros, um por um: a forma da mão, o lugar, o movimento, a direção da palma e a expressão do rosto. A maior parte dos erros dos iniciantes está na troca de um único parâmetro.
 
-## Configuração de mão
+## Configuração de mão e ponto de articulação
+
+### Configuração de mão
 
 A configuração de mão (CM) é a forma que a mão assume na realização do sinal: quais dedos estão estendidos, quais estão dobrados, se estão juntos ou separados, onde fica o polegar. Algumas configurações coincidem com as letras do alfabeto manual e com os numerais, e por isso são identificadas por eles: mão em A, em B, em L, em S, em 1, em 5. Outras recebem nomes descritivos: mão em garra, em pinça, em bico.
 
@@ -75,7 +77,7 @@ Há sinais em que a configuração permanece a mesma do início ao fim, e sinais
 
 > [EXEMPLO] Faça o seguinte treino de "ginástica" para as mãos: com a mão dominante, forme lentamente a sequência A, S, B, 5, C, L, Y, 1. Mantenha cada configuração por dois segundos, conferindo no espelho a posição do polegar. Repita três vezes, aumentando a velocidade. Depois, repita com a outra mão. Em poucos dias, as formas saem sem esforço.
 
-## Ponto de articulação
+### Ponto de articulação
 
 O ponto de articulação (PA), também chamado de locação (L), é o lugar onde o sinal é realizado. Pode ser uma parte do corpo, que a mão toca ou da qual se aproxima, ou o espaço à frente do corpo, chamado de espaço neutro.
 

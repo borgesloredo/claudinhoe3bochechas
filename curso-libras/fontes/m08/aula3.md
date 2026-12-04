@@ -161,7 +161,7 @@ Note, de todo modo, que na comunicação cotidiana sobre trajetos os pontos card
 
 ## Classificadores e deslocamento
 
-Chegou o momento de apresentar, ou retomar, um dos recursos mais expressivos das línguas de sinais: os **classificadores**. De modo simplificado, classificadores são configurações de mão que representam uma classe de coisas (uma pessoa, um veículo, um objeto plano, um objeto cilíndrico) e que podem ser movimentadas e posicionadas no espaço para mostrar onde essa coisa está, como é e para onde vai. A literatura linguística sobre a Libras descreve os classificadores como formas que, incorporadas ao movimento, funcionam de modo semelhante a verbos de movimento e de localização (Ferreira-Brito, 1995; Quadros; Karnopp, 2004). Felipe (2007) apresenta os classificadores em seu curso básico como configurações de mão que substituem o nome que os precede.
+Chegou o momento de apresentar, ou retomar, um dos recursos mais expressivos das línguas de sinais: os **classificadores**. De modo simplificado, classificadores são configurações de mão que representam uma classe de coisas (uma pessoa, um veículo, um objeto plano, um objeto cilíndrico) e que podem ser movimentadas e posicionadas no espaço para mostrar onde essa coisa está, como é e para onde vai. A literatura linguística sobre a Libras descreve os classificadores como formas que, incorporadas ao movimento, funcionam de modo semelhante a verbos de movimento e de localização (Ferreira-Brito, 1995) e (Quadros; Karnopp, 2004). Felipe (2007) apresenta os classificadores em seu curso básico como configurações de mão que substituem o nome que os precede.
 
 Três classificadores são especialmente úteis para falar de trajetos:
 

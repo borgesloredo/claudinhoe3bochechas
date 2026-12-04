@@ -48,7 +48,7 @@ Essas produções pertencem ao que se chama de literatura surda. Karnopp (2006) 
 
 ## Gostos, preferências e companhia
 
-O primeiro bloco de sinais reúne o que você precisa para falar de preferências e para propor algo a alguém. O sinal GOSTAR é feito com a mão aberta sobre o peito, em movimento circular. NÃO-GOSTAR é mais um exemplo de negação incorporada, como o par TER e NÃO-TER da segunda aula: a mão parte do peito e se afasta, virando-se para fora, com expressão facial negativa. A literatura descreve esse tipo de sinal, em que a negação se expressa por uma alteração do movimento, e não pelo acréscimo do sinal NÃO (Ferreira-Brito, 1995; Quadros; Karnopp, 2004).
+O primeiro bloco de sinais reúne o que você precisa para falar de preferências e para propor algo a alguém. O sinal GOSTAR é feito com a mão aberta sobre o peito, em movimento circular. NÃO-GOSTAR é mais um exemplo de negação incorporada, como o par TER e NÃO-TER da segunda aula: a mão parte do peito e se afasta, virando-se para fora, com expressão facial negativa. A literatura descreve esse tipo de sinal, em que a negação se expressa por uma alteração do movimento, e não pelo acréscimo do sinal NÃO (Ferreira-Brito, 1995) e (Quadros; Karnopp, 2004).
 
 AMIGO é feito com a mão aberta tocando o peito. JUNTO aproxima os dois indicadores, que passam a se mover lado a lado. VAMOS é um movimento de convite com a mão aberta. VER parte dos olhos em direção ao que é visto e serve também para "assistir".
 
@@ -159,7 +159,7 @@ Registre os parâmetros de cada um e compare com outra fonte do banco de referê
 
 É comum que ouvintes se surpreendam ao saber que pessoas surdas dançam, frequentam festas com música e, em muitos casos, apreciam ritmo. A surpresa nasce da ideia de que a surdez seria um mundo de silêncio absoluto e de privação. Gesser (2009) discute essa crença e mostra que ela diz mais sobre o olhar do ouvinte do que sobre a experiência dos surdos. A surdez não é uma condição única: há diferentes graus de perda auditiva, e a vibração do som pode ser percebida pelo corpo. Além disso, a relação de cada pessoa surda com a música é individual; há quem goste e há quem não se interesse, como entre os ouvintes.
 
-O que importa, do ponto de vista cultural, é perceber que as comunidades surdas têm suas próprias formas de arte, apoiadas na visão: a poesia em sinais, com ritmo marcado pelo movimento das mãos; o teatro surdo; a contação de histórias; o humor (Karnopp, 2006; Strobel, 2008). Em vez de perguntar "como o surdo faz sem música?", vale mais perguntar "que arte os surdos produzem?".
+O que importa, do ponto de vista cultural, é perceber que as comunidades surdas têm suas próprias formas de arte, apoiadas na visão: a poesia em sinais, com ritmo marcado pelo movimento das mãos; o teatro surdo; a contação de histórias; o humor (Karnopp, 2006) e (Strobel, 2008). Em vez de perguntar "como o surdo faz sem música?", vale mais perguntar "que arte os surdos produzem?".
 
 ## Acessibilidade cultural: o que dizem as leis
 
