@@ -438,7 +438,7 @@ def citacoes_desconhecidas(texto):
             if c not in conhecidos and not any(k.endswith(c) for k in conhecidos): achados.add(c)
     for mm in re.finditer(r"\b([A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-zà-ú\-]+(?: e [A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-zà-ú\-]+)?) \((\d{4}[a-z]?)\)", texto):
         c = '%s, %s' % (mm.group(1).replace(' e ', '; '), mm.group(2))
-        if c not in conhecidos: achados.add(c)
+        if c not in conhecidos and not any(k.endswith(c) for k in conhecidos): achados.add(c)
     return sorted(achados)
 
 
