@@ -34,7 +34,9 @@ Instalar: `npx skills add <dono/repo>`.
 | `graphify` | Grafo de conhecimento de código/documentos | [safishamsi/graphify](https://github.com/safishamsi/graphify) | Apache-2.0 | ✅ | | |
 | `playwright-cli` | Automação de navegador | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | Apache-2.0 | ✅ | | |
 | `find-skills` | Busca e instala skills (`npx skills`) | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | ✅ | | |
-| `motion-design` | Princípios de motion design | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | ✅ | | |
+| `motion-design` | Princípios de motion design | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | ✅ | |✅ |
+| `cinetic` | Filme de lançamento em Remotion com checagem de quadros | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | MIT | | | ✅ |
+| `motionmaxxing` | Motion anti-slop em HTML/GSAP com gates e lint | [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Apache-2.0 | | | ✅ |
 | `superset` | Paradev/Superset: agentes e workspaces | [paradevai/paradev](https://github.com/paradevai/paradev) | MIT | ✅ | | |
 | `editonny` | Edição de vídeo | [soumatheusgomes/editonny](https://github.com/soumatheusgomes/editonny) | a conferir | ✅ | | |
 
