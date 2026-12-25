@@ -114,3 +114,4 @@ Skills auditadas e testadas pelo Klaus. Cada uma está na mesma estrutura das de
 | [`add-zooms`](skills/add-zooms/) | vídeo | Dá zoom na palavra enfatizada de um vídeo de fala, com motor corrigido para não tremer | [louisedesadeleer/add-zooms](https://github.com/louisedesadeleer/add-zooms) | MIT | | | ✅ |
 | [`b-roll-finder`](skills/b-roll-finder/) | vídeo | Escolhe a imagem de apoio certa e encaixa o corte na palavra falada | [louisedesadeleer/b-roll-finder](https://github.com/louisedesadeleer/b-roll-finder) | MIT | | | ✅ |
 | [`gl-transitions`](skills/gl-transitions/) | vídeo | 125 transições em shader entre cenas, com exemplo pronto em Remotion | [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) | MIT | | | ✅ |
+| [`earshot`](skills/earshot/) | vídeo | Cria efeito sonoro a partir de um pedido em texto, com 922 sons e sem chave | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | MIT | | | ✅ |
