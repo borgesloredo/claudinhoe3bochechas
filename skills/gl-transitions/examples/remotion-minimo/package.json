@@ -1,0 +1,1 @@
+{"name":"glt","private":true,"type":"module","dependencies":{"@gl-transitions/remotion":"2.0.0","gl-transitions":"^3.9.0","@remotion/cli":"4.0.550","@remotion/transitions":"4.0.550","remotion":"4.0.550","react":"19.2.3","react-dom":"19.2.3"}}
